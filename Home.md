@@ -1,0 +1,5 @@
+Welcome to the PowerBI_BubbleWaveGauge wiki!
+
+Mathieu Galoseau
+04/04/2016
+https://github.com/MathieuGaloseau/PowerBI_BubbleWaveGauge
