@@ -2,6 +2,4 @@ Welcome to the PowerBI_BubbleWaveGauge wiki!
 
 Mathieu Galoseau
 04/04/2016
-![](https://drive.google.com/file/d/0B5xbnHq4lNe7TWZaWXZlWnFCdVk/view?usp=sharing)
-![](https://drive.google.com/file/d/0B5xbnHq4lNe7bTF5WWlqX1ZtMnc/view?usp=sharing)
-![](https://drive.google.com/file/d/0B5xbnHq4lNe7TEZwWF9IanRJN1k/view?usp=sharing)
+![](https://photos.google.com/share/AF1QipNcpE9vA0MCUYVF3208sBc32bkYXTw6udr-WhmqJSxL7xywK9q2nW_iIdMK4GL0BA?key=VzFxYVRjWWFsOHRXY3pCZ2pEenBfUHR3Y3BxWUtR)
